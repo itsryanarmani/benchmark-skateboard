@@ -3,7 +3,7 @@
 > Deterministic physical-reasoning benchmark for 24 skateboard tricks across Earth, Moon, and Mars conditions.
 
 Package: https://www.npmjs.com/package/benchmark-skateboard
-Repository: https://github.com/pooriaarab/benchmark-skateboard
+Repository: https://github.com/itsryanarmani/benchmark-skateboard
 Directory: https://private-repo-337e.com/benchmarks/benchmark-skateboard
 
 ## Measure

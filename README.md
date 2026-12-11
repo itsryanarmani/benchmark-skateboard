@@ -2,7 +2,7 @@
 
 Paper: [10.5281/zenodo.23752429](https://doi.org/10.5281/zenodo.23752429)
 
-[![npm](https://img.shields.io/npm/v/benchmark-skateboard)](https://www.npmjs.com/package/benchmark-skateboard) [![CI](https://github.com/pooriaarab/benchmark-skateboard/actions/workflows/ci.yml/badge.svg)](https://github.com/pooriaarab/benchmark-skateboard/actions/workflows/ci.yml) [![license](https://img.shields.io/npm/l/benchmark-skateboard)](./LICENSE) [![types](https://img.shields.io/badge/TypeScript-types-3178c6)](#sdk)
+[![npm](https://img.shields.io/npm/v/benchmark-skateboard)](https://www.npmjs.com/package/benchmark-skateboard) [![CI](https://github.com/itsryanarmani/benchmark-skateboard/actions/workflows/ci.yml/badge.svg)](https://github.com/itsryanarmani/benchmark-skateboard/actions/workflows/ci.yml) [![license](https://img.shields.io/npm/l/benchmark-skateboard)](./LICENSE) [![types](https://img.shields.io/badge/TypeScript-types-3178c6)](#sdk)
 
 [AI Benchmark Index](https://private-repo-337e.com/benchmarks/benchmark-skateboard) · [npm](https://www.npmjs.com/package/benchmark-skateboard) · [HTTP API](#http-api) · [MCP](#model-context-protocol)
 
@@ -138,19 +138,19 @@ npm run ci:local
 
 The gate builds the package, rejects trivial answers, runs the mock over every task, calls every CLI and HTTP route, opens the MCP server with the official client, and writes `artifacts/e2e-report.json`.
 
-Version 0.2.0 is alpha. Schemas and task assumptions may change before 1.0. Report defects in [GitHub Issues](https://github.com/pooriaarab/benchmark-skateboard/issues).
+Version 0.2.0 is alpha. Schemas and task assumptions may change before 1.0. Report defects in [GitHub Issues](https://github.com/itsryanarmani/benchmark-skateboard/issues).
 
 ## License
 
-[MIT](LICENSE) © Pooria Arab. The original glossary table is also offered under CC0-1.0 as recorded in `data/tricks.json`.
+[MIT](LICENSE) © Ryan Armani. The original glossary table is also offered under CC0-1.0 as recorded in `data/tricks.json`.
 
 ## Cite
 
 Please cite this package with its Zenodo DOI. The DOI below names all versions. GitHub also shows a "Cite this repository" box from `CITATION.cff`.
 
 ```bibtex
-@software{arab2026benchmarkskateboard,
-  author  = {Arab, Pooria},
+@software{armani2026benchmarkskateboard,
+  author  = {Armani, Ryan},
   title   = {benchmark-skateboard},
   year    = {2026},
   version = {0.2.0},

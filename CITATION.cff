@@ -3,13 +3,13 @@ message: "If you use this work, please cite it using the metadata below."
 title: "benchmark-skateboard"
 type: software
 authors:
-  - family-names: Arab
-    given-names: Pooria
+  - family-names: Armani
+    given-names: Ryan
 version: "0.2.0"
 date-released: 2026-10-16
 license: MIT
 doi: 10.5281/zenodo.23422365
-repository-code: https://github.com/pooriaarab/benchmark-skateboard
+repository-code: https://github.com/itsryanarmani/benchmark-skateboard
 url: "https://private-repo-337e.com/benchmarks/benchmark-skateboard"
 abstract: "AI benchmark for skateboard trick rotations, projectile physics, and deterministic model evaluation."
 keywords:
@@ -22,8 +22,8 @@ preferred-citation:
   type: report
   title: "Benchmark Skateboard: Signed Rotations and Flight-Time Constraints"
   authors:
-    - family-names: Arab
-      given-names: Pooria
+    - family-names: Armani
+      given-names: Ryan
       orcid: "https://orcid.org/0009-0005-9964-6841"
   year: 2026
   doi: 10.5281/zenodo.23752429

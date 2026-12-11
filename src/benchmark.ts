@@ -20,7 +20,7 @@ const definition: BenchmarkDefinition = {
     {
       name: "Human-written skateboard trick glossary",
       kind: "human-written",
-      url: "https://github.com/pooriaarab/benchmark-skateboard/blob/main/data/tricks.json",
+      url: "https://github.com/itsryanarmani/benchmark-skateboard/blob/main/data/tricks.json",
       licence: "CC0-1.0",
       howToGet:
         "Read data/tricks.json; its sources array names each public reference page used to check factual trick combinations.",
@@ -44,7 +44,7 @@ const definition: BenchmarkDefinition = {
     {
       name: "Seeded projectile-motion task generator",
       kind: "synthetic",
-      url: "https://github.com/pooriaarab/benchmark-skateboard/blob/main/scripts/gen-tasks.mjs",
+      url: "https://github.com/itsryanarmani/benchmark-skateboard/blob/main/scripts/gen-tasks.mjs",
       licence: "MIT",
       howToGet: "Run `node scripts/gen-tasks.mjs --seed 20261015 --split public` from the repository root.",
       retrievedAt: "2026-10-15T00:00:00.000Z",

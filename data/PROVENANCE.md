@@ -5,7 +5,7 @@ This file is generated from the benchmark definition.
 ## Human-written skateboard trick glossary
 
 - Kind: `human-written`
-- URL: https://github.com/pooriaarab/benchmark-skateboard/blob/main/data/tricks.json
+- URL: https://github.com/itsryanarmani/benchmark-skateboard/blob/main/data/tricks.json
 - Licence: `CC0-1.0`
 - Retrieved: 2026-10-15T00:00:00.000Z
 - How to get it: Read data/tricks.json; its sources array names each public reference page used to check factual trick combinations.
@@ -25,7 +25,7 @@ This file is generated from the benchmark definition.
 ## Seeded projectile-motion task generator
 
 - Kind: `synthetic`
-- URL: https://github.com/pooriaarab/benchmark-skateboard/blob/main/scripts/gen-tasks.mjs
+- URL: https://github.com/itsryanarmani/benchmark-skateboard/blob/main/scripts/gen-tasks.mjs
 - Licence: `MIT`
 - Retrieved: 2026-10-15T00:00:00.000Z
 - How to get it: Run `node scripts/gen-tasks.mjs --seed 20261015 --split public` from the repository root.
